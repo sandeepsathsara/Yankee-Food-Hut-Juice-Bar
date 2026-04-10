@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yankee Food Hut & Juice Bar | Premium Sri Lankan Cuisine</title>
+  <meta name="description" content="Yankee Food Hut & Juice Bar - Authentic Sri Lankan cuisine, fresh juices, sweets, short eats and biryani. Order now: 076 106 3483 / 071 032 3388" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-y">Y</span>ankee
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-tagline">Food Hut & Juice Bar</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-icon">🍛</div>
+        <div class="brand-text">
+          <span class="brand-name">Yankee</span>
+          <span class="brand-sub">Food Hut & Juice Bar</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-cta cart-nav-btn" id="cartNavBtn" onclick="toggleCart()">
+        🛒 My Order <span class="cart-nav-count" id="cartNavCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🌿 Authentic Sri Lankan Flavors</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Taste the</span>
+        <span class="hero-title-line accent">Soul of</span>
+        <span class="hero-title-line">Sri Lanka</span>
+      </h1>
+      <p class="hero-desc">From fragrant Biryani to refreshing Fruit Juices — crafted with love, served with pride. Premium quality at affordable prices in LKR.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          <span>Explore Menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:0761063483" class="btn btn-ghost">
+          <span>📞 Call to Order</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Menu Categories</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Menu Items</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Fresh Daily</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🍛 Biryani</span><span>•</span>
+      <span>🥤 Fresh Juices</span><span>•</span>
+      <span>🧁 Sweets</span><span>•</span>
+      <span>🥪 Sandwiches</span><span>•</span>
+      <span>🍱 Short Eats</span><span>•</span>
+      <span>🥛 Milkshakes</span><span>•</span>
+      <span>🫓 Indian Foods</span><span>•</span>
+      <span>🍽️ Kaha Bath</span><span>•</span>
+      <span>🌿 Catering Available</span><span>•</span>
+
+      <span>🍛 Biryani</span><span>•</span>
+      <span>🥤 Fresh Juices</span><span>•</span>
+      <span>🧁 Sweets</span><span>•</span>
+      <span>🥪 Sandwiches</span><span>•</span>
+      <span>🍱 Short Eats</span><span>•</span>
+      <span>🥛 Milkshakes</span><span>•</span>
+      <span>🫓 Indian Foods</span><span>•</span>
+      <span>🍽️ Kaha Bath</span><span>•</span>
+      <span>🌿 Catering Available</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT STRIP ========== -->
+  <section class="about-strip">
+    <div class="container">
+      <div class="about-cards">
+        <div class="about-card" data-animate="fade-up">
+          <div class="about-icon">🌿</div>
+          <h3>Fresh Ingredients</h3>
+          <p>Every dish prepared daily with the finest locally sourced ingredients</p>
+        </div>
+        <div class="about-card" data-animate="fade-up" style="--delay:0.1s">
+          <div class="about-icon">👨‍🍳</div>
+          <h3>Expert Chefs</h3>
+          <p>Traditional recipes perfected over generations, cooked with passion</p>
+        </div>
+        <div class="about-card" data-animate="fade-up" style="--delay:0.2s">
+          <div class="about-icon">🚀</div>
+          <h3>Quick Service</h3>
+          <p>Fast delivery and catering available for all events and celebrations</p>
+        </div>
+        <div class="about-card" data-animate="fade-up" style="--delay:0.3s">
+          <div class="about-icon">💰</div>
+          <h3>Best Prices</h3>
+          <p>Premium quality food at the most affordable prices in LKR</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">What We Serve</h2>
+        <p class="section-desc">Explore our wide range of authentic Sri Lankan delicacies and tropical beverages</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs" data-animate="fade-up">
+        <button class="menu-tab active" data-tab="rice" id="tab-rice">🍛 Rice & Meals</button>
+        <button class="menu-tab" data-tab="shorteats" id="tab-shorteats">🍱 Short Eats</button>
+        <button class="menu-tab" data-tab="sandwiches" id="tab-sandwiches">🥪 Sandwiches</button>
+        <button class="menu-tab" data-tab="sweets" id="tab-sweets">🧁 Sweets</button>
+        <button class="menu-tab" data-tab="indian" id="tab-indian">🫓 Indian Foods</button>
+        <button class="menu-tab" data-tab="juices" id="tab-juices">🥤 Fruit Juices</button>
+        <button class="menu-tab" data-tab="milkshakes" id="tab-milkshakes">🥛 Milkshakes</button>
+        <a href="rice-meals.html" class="menu-tab" style="background:rgba(232,137,12,0.08);border-color:rgba(232,137,12,0.3);color:var(--primary-light);">🔗 Full Pages</a>
+      </div>
+
+      <!-- ====== RICE & MEALS ====== -->
+      <div class="menu-panel active" id="panel-rice">
+        <div class="menu-panel-hero">
+          <img src="assets/1.jpeg" alt="Yankee Rice & Biryani" class="panel-hero-img" loading="lazy" />
+          <div class="panel-hero-overlay">
+            <h3>Rice & Main Meals</h3>
+            <p>Authentic Sri Lankan home-style cooking</p>
+          </div>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card" data-animate="fade-up" data-name="Chicken Biryani" data-price="650">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.13 (1).jpeg" alt="Chicken Biryani" loading="lazy" />
+              <div class="menu-card-badge">⭐ Best Seller</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Chicken Biryani</h4>
+              <p>Fragrant saffron rice with whole roasted chicken leg, pineapple, cucumber & egg</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">650</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Kaha Bath (Yellow Rice)" data-price="550">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14 (2).jpeg" alt="Kaha Bath" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Kaha Bath (Yellow Rice Meal)</h4>
+              <p>Traditional yellow rice with green chutney, cucumber, boiled egg & chicken</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">550</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Traditional Rice & Curry" data-price="450">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.13.jpeg" alt="Traditional Rice & Curry" loading="lazy" />
+              <div class="menu-card-badge">🌿 Local Fav</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Traditional Rice & Curry</h4>
+              <p>Authentic home-style Sri Lankan rice with chicken curry, dhal & accompaniments</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">450</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Fried Rice & Chicken Curry" data-price="500">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14.jpeg" alt="Fried Rice & Chicken Curry" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Fried Rice & Chicken Curry</h4>
+              <p>Wok-tossed fried rice served with rich chicken curry and sambals</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">500</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.4s" data-name="Hotel Style Fried Rice Combo" data-price="480">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14 (1).jpeg" alt="Fried Rice Hotel Style" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Hotel Style Fried Rice Combo</h4>
+              <p>Classic hotel-style fried rice with mixed chicken curry served with a side salad</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">480</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.5s" data-name="Large Biryani Pack" data-price="800">
+            <div class="menu-card-img-wrap">
+              <img src="assets/WhatsApp Image 2026-04-10 at 13.22.15.jpeg" alt="Biryani Large Portion" loading="lazy" />
+              <div class="menu-card-badge">🔥 Popular</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Large Biryani Pack</h4>
+              <p>Generous biryani with two chicken pieces, green chutney & raita — great value!</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">800</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== SHORT EATS ====== -->
+      <div class="menu-panel" id="panel-shorteats">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #5C3D11, #8B5E3C);">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (1).jpeg" alt="Short Eats Price List" class="panel-hero-img" loading="lazy" style="object-fit:cover; object-position:center 38%;" />
+          <div class="panel-hero-overlay">
+            <h3>Short Eats</h3>
+            <p>Perfect snacks for any time of day</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-4">
+          <div class="menu-card" data-animate="fade-up" data-name="Cutlets" data-price="50">
+            <div class="menu-card-img-wrap" style="height:170px">
+              <img src="assets/Cutlets.jpg" alt="Cutlets" loading="lazy" onerror="this.onerror=null;this.src='assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (1).jpeg';" style="object-fit:cover; object-position:center;" />
+              <div class="menu-card-badge" style="background:linear-gradient(135deg,#c17f24,#e8890c)">🔥 Popular</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Cutlets</h4>
+              <p>Crispy golden cutlets with spiced filling</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">50</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add to Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Roll" data-price="65">
+            <div class="menu-card-img-wrap" style="height:170px">
+              <img src="assets/rolls.webp" alt="Roll" loading="lazy" onerror="this.onerror=null;this.src='assets/generated/sandwich_egg.png';" style="object-fit:cover; object-position:center;" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Roll</h4>
+              <p>Egg roll with savory chicken filling</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">65</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add to Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Patties" data-price="60">
+            <div class="menu-card-img-wrap" style="height:170px">
+              <img src="assets/patties.jpeg" alt="Patties" loading="lazy" onerror="this.onerror=null;this.src='assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (1).jpeg';" style="object-fit:cover; object-position:center;" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Patties</h4>
+              <p>Flaky pastry with seasoned filling</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">60</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add to Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Pastry" data-price="75">
+            <div class="menu-card-img-wrap" style="height:170px">
+              <img src="assets/Pastry.jpg" alt="Pastry" loading="lazy" onerror="this.onerror=null;this.src='assets/generated/sweet_cakes.png';" style="object-fit:cover; object-position:center;" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Pastry</h4>
+              <p>Buttery pastry with mixed filling</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">75</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add to Order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Price image reference -->
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (1).jpeg" alt="Short Eats Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+
+      <!-- ====== SANDWICHES ====== -->
+      <div class="menu-panel" id="panel-sandwiches">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #2C1810, #8B4513)">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11.jpeg" alt="Sandwich Menu" class="panel-hero-img" loading="lazy" style="object-fit:contain;" />
+          <div class="panel-hero-overlay">
+            <h3>Sandwich Menu</h3>
+            <p>Fresh, handcrafted sandwiches made to order</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-3">
+          <div class="menu-card" data-animate="fade-up" data-name="Club Sandwich" data-price="250">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/sandwich_club.png" alt="Club Sandwich" loading="lazy" />
+              <div class="menu-card-badge">⭐ Chef's Pick</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Club Sandwich</h4>
+              <p>Triple-decker with chicken, cheese, tomato, lettuce & mayo</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">250</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Cheese Sandwich" data-price="150">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/sandwich_cheese.png" alt="Cheese Sandwich" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Normal Cheese Sandwich</h4>
+              <p>Classic buttered sandwich with melted cheese</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">150</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Garlic & Coriander Sandwich" data-price="100">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/sandwich_garlic.png" alt="Garlic Coriander Sandwich" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Garlic & Coriander</h4>
+              <p>Aromatic garlic butter with fresh coriander on toasted bread</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">100</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Tuna Sandwich" data-price="120">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/sandwich_tuna.png" alt="Tuna Sandwich" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Tuna Sandwich</h4>
+              <p>Seasoned tuna with onion and mayo between fresh slices</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">120</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.4s" data-name="Egg Sandwich" data-price="80">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/sandwich_egg.png" alt="Egg Sandwich" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Egg Sandwich</h4>
+              <p>Fresh egg filling with spices and vegetables</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">80</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11.jpeg" alt="Sandwich Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+
+      <!-- ====== SWEETS ====== -->
+      <div class="menu-panel" id="panel-sweets">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #7B3F00, #c8850a);">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.10.jpeg" alt="Sweets Price List" class="panel-hero-img" loading="lazy" style="object-fit:contain;" />
+          <div class="panel-hero-overlay">
+            <h3>Sweets & Cakes</h3>
+            <p>Traditional Sri Lankan sweets & artisan cakes</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-4">
+          <div class="menu-card" data-animate="fade-up" data-name="Konde Kavum" data-price="55">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_kavum.png" alt="Konde Kavum" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Konde Kavum</h4>
+              <p>Traditional palm sugar kavum</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">55</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Mun Kavum" data-price="50">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_kavum.png" alt="Mun Kavum" loading="lazy" style="object-position: 70% center" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Mun Kavum</h4>
+              <p>Crispy mung bean kavum</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">50</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Kokis" data-price="20">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_kokis.png" alt="Kokis" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Kokis</h4>
+              <p>Lacy coconut milk crispy snack</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">20</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Aluwa" data-price="28">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_aluwa.png" alt="Aluwa" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Aluwa</h4>
+              <p>Soft rice flour & jaggery sweet</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">28</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.4s" data-name="Butter Cake (1Kg)" data-price="950">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_cakes.png" alt="Butter Cake" loading="lazy" />
+              <div class="menu-card-badge">🎂 1Kg</div>
+            </div>
+            <div class="menu-card-body">
+              <h4>Butter Cake (1Kg)</h4>
+              <p>Rich, moist homemade butter cake</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">950</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.5s" data-name="Lava Cake" data-price="180">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_cakes.png" alt="Lava Cake" loading="lazy" style="object-position: right center" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Lava Cake</h4>
+              <p>Warm chocolate lava cake</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">180</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.6s" data-name="Wedding Cake" data-price="100">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_cakes.png" alt="Wedding Cake" loading="lazy" style="object-position: left center" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Wedding Cake</h4>
+              <p>Custom wedding & celebration cakes (price varies)</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">100+</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.7s" data-name="Cupcake" data-price="80">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/sweet_cakes.png" alt="Cupcake" loading="lazy" style="object-position: center bottom" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Cupcake</h4>
+              <p>Decorative frosted cupcakes</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">80</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.10.jpeg" alt="Sweets Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+
+      <!-- ====== INDIAN FOODS ====== -->
+      <div class="menu-panel" id="panel-indian">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #4a2000, #c17f24);">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12 (1).jpeg" alt="Indian Food Price List" class="panel-hero-img" loading="lazy" style="object-fit:contain;" />
+          <div class="panel-hero-overlay">
+            <h3>Indian Foods</h3>
+            <p>Authentic South Indian delicacies</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-3">
+          <div class="menu-card" data-animate="fade-up" data-name="Parata" data-price="100">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/indian_parata.png" alt="Parata" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Parata (পরাটা)</h4>
+              <p>Flaky layered flatbread served with curry</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">100</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Puri" data-price="100">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/indian_puri.png" alt="Puri" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Puri (పూరీ)</h4>
+              <p>Puffed deep-fried bread with curry</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">100</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Dosa with Chatni" data-price="100">
+            <div class="menu-card-img-wrap">
+              <img src="assets/generated/indian_dosa.png" alt="Dosa" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>Those with Chatni (தோசை சட்னியுடன்)</h4>
+              <p>Crispy dosa served with coconut chutney</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">100</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12 (1).jpeg" alt="Indian Food Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+
+      <!-- ====== FRUIT JUICES ====== -->
+      <div class="menu-panel" id="panel-juices">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #1a4a1a, #2e8b57);">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12.jpeg" alt="Fruit Juice Price List" class="panel-hero-img" loading="lazy" style="object-fit:contain;" />
+          <div class="panel-hero-overlay">
+            <h3>Fruit Juices</h3>
+            <p>100% fresh tropical fruit juices</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-4">
+          <div class="menu-card" data-animate="fade-up" data-name="Orange Juice" data-price="330">
+            <div class="menu-card-img-wrap" style="height:160px;background:#FF6B2B22">
+              <img src="assets/generated/juice_orange.png" alt="Orange Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍊 Orange Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">330</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Avocado Juice" data-price="200">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_avocado_1775838104321.png" alt="Avocado Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🥑 Avocado Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">200</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Watermelon Juice" data-price="180">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_watermelon.png" alt="Watermelon Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍉 Watermelon Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">180</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Lemon Juice" data-price="220">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_lemon.png" alt="Lemon Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍋 Lemon Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">220</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.4s" data-name="Pineapple Juice" data-price="280">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_pineapple_1775838133680.png" alt="Pineapple Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍍 Pineapple Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">280</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.5s" data-name="Passion Mojtio" data-price="250">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_passion_1775838159331.png" alt="Passion Mojito" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🌸 Passion Mojtio</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">250</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.6s" data-name="Papaya Juice" data-price="180">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_papaya_1775838189746.png" alt="Papaya Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍈 Papaya Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">180</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.7s" data-name="Woodapple Juice" data-price="300">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_woodapple_1775838243593.png" alt="Woodapple Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🪵 Woodapple Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">300</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.8s" data-name="Pomegranate Juice" data-price="750">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/juice_pomegranate_1775838274281.png" alt="Pomegranate Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍎 Pomegranate Juice</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">750</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.9s" data-name="Fruit Salad" data-price="200">
+            <div class="menu-card-img-wrap" style="height:160px">
+              <img src="assets/generated/fruit_salad_1775838299937.png" alt="Fruit Salad" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🥗 Fruit Salad</h4>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">200</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12.jpeg" alt="Juice Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+
+      <!-- ====== MILKSHAKES ====== -->
+      <div class="menu-panel" id="panel-milkshakes">
+        <div class="menu-panel-hero" style="background: linear-gradient(135deg, #1a3a5c, #2980B9);">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (2).jpeg" alt="Milkshake Price List" class="panel-hero-img" loading="lazy" style="object-fit:contain;" />
+          <div class="panel-hero-overlay">
+            <h3>Milk Shakes</h3>
+            <p>Creamy indulgent milkshakes</p>
+          </div>
+        </div>
+        <div class="menu-grid menu-grid-4">
+          <div class="menu-card" data-animate="fade-up" data-name="Avocado Milkshake" data-price="250">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/shake_avocado_1775838327121.png" alt="Avocado Shake" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🥑 Avocado Shake</h4>
+              <p>Creamy fresh avocado blended smooth</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">250</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.1s" data-name="Chocolate Milkshake" data-price="200">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/shake_chocolate.png" alt="Chocolate Shake" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍫 Chocolate Shake</h4>
+              <p>Rich dark chocolate with whipped cream</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">200</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.2s" data-name="Strawberry Milkshake" data-price="280">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/shake_strawberry.png" alt="Strawberry Shake" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍓 Strawberry Shake</h4>
+              <p>Blended fresh strawberries with cream</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">280</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.3s" data-name="Mango Lassie" data-price="300">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/shake_mango_1775838380638.png" alt="Mango Lassie" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🥭 Mango Lassie</h4>
+              <p>Sweet tropical mango yogurt blend</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">300</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.4s" data-name="Pineapple Milkshake" data-price="280">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/juice_pineapple_1775838133680.png" alt="Pineapple Shake" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🍍 Pine Apple Shake</h4>
+              <p>Tangy pineapple blended creamy smooth</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">280</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.5s" data-name="Wood Apple Milkshake" data-price="300">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/juice_woodapple_1775838243593.png" alt="Wood Apple Shake" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🪵 Wood Apple Shake</h4>
+              <p>Traditional wood apple creamy milkshake</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">300</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card" data-animate="fade-up" style="--delay:0.6s" data-name="Vanilla Milkshake" data-price="200">
+            <div class="menu-card-img-wrap" style="height:180px">
+              <img src="assets/generated/shake_chocolate.png" alt="Vanilla Shake" loading="lazy" style="filter:saturate(0.1) brightness(1.4) contrast(0.9)" />
+            </div>
+            <div class="menu-card-body">
+              <h4>🌼 Vanilla Shake</h4>
+              <p>Classic smooth vanilla cream milkshake</p>
+              <div class="card-footer-row">
+                <div class="price-tag"><span class="currency">LKR</span><span class="amount">200</span></div>
+                <button class="add-to-cart-btn" onclick="addToCart(this)">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="price-image-ref" data-animate="fade-up">
+          <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (2).jpeg" alt="Milkshake Price Board" loading="lazy" />
+          <p>Official Price Board</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Fresh From Our Kitchen</h2>
+        <p class="section-desc">A glimpse at our authentic dishes and warm hospitality</p>
+      </div>
+      <div class="gallery-grid" data-animate="fade-up">
+        <div class="gallery-item gallery-large">
+          <img src="assets/1.jpeg" alt="Yankee Food Hut Banner" loading="lazy" />
+          <div class="gallery-overlay"><span>Yankee Food Hut & Juice Bar</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.13 (1).jpeg" alt="Chicken Biryani" loading="lazy" />
+          <div class="gallery-overlay"><span>Chicken Biryani</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.13 (2).jpeg" alt="Fried Rice & Curry" loading="lazy" />
+          <div class="gallery-overlay"><span>Fried Rice & Curry</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.13.jpeg" alt="Traditional Meal" loading="lazy" />
+          <div class="gallery-overlay"><span>Traditional Rice Meal</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14.jpeg" alt="Hotel Style Meal" loading="lazy" />
+          <div class="gallery-overlay"><span>Hotel Style Fried Rice</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14 (2).jpeg" alt="Kaha Bath" loading="lazy" />
+          <div class="gallery-overlay"><span>Kaha Bath Pack</span></div>
+        </div>
+        <div class="gallery-item gallery-large">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.15.jpeg" alt="Biryani Pack" loading="lazy" />
+          <div class="gallery-overlay"><span>Large Biryani Pack</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/WhatsApp Image 2026-04-10 at 13.22.14 (1).jpeg" alt="Combo Meal" loading="lazy" />
+          <div class="gallery-overlay"><span>Combo Meal</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATERING BANNER ========== -->
+  <section class="catering-banner">
+    <div class="catering-bg"></div>
+    <div class="container catering-content" data-animate="fade-up">
+      <div class="catering-text">
+        <span class="section-tag">🎪 Events & Catering</span>
+        <h2>Planning an Event?</h2>
+        <p>We provide full catering services for weddings, birthday parties, corporate events and all celebrations. All food available every day — open for your festive needs.</p>
+        <p class="catering-sinhala">උත්සව සඳහා අවශ්‍ය ආහාර ආදී සියලුම දෑ ඔබට අපෙන් සිටි ගත හැකි.</p>
+      </div>
+      <div class="catering-cta">
+        <a href="tel:0761063483" class="btn btn-primary btn-large" id="cta-call1">
+          📞 076 106 3483
+        </a>
+        <a href="tel:0710323388" class="btn btn-ghost btn-large" id="cta-call2">
+          📞 071 032 3388
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-desc">Ready to order? Call us or visit us today!</p>
+      </div>
+      <div class="contact-grid" data-animate="fade-up">
+        <div class="contact-card" id="contact-phone1">
+          <div class="contact-icon">📞</div>
+          <h3>Call to Order</h3>
+          <a href="tel:0761063483" class="contact-value">076 106 3483</a>
+          <a href="tel:0710323388" class="contact-value">071 032 3388</a>
+        </div>
+        <div class="contact-card" id="contact-hours">
+          <div class="contact-icon">⏰</div>
+          <h3>Opening Hours</h3>
+          <p class="contact-value">Monday – Sunday</p>
+          <p class="contact-value">7:00 AM – 10:00 PM</p>
+        </div>
+        <div class="contact-card" id="contact-service">
+          <div class="contact-icon">🚀</div>
+          <h3>Our Services</h3>
+          <p class="contact-value">Dine In • Takeaway</p>
+          <p class="contact-value">Catering • Events</p>
+        </div>
+        <div class="contact-card" id="contact-social">
+          <div class="contact-icon">🥇</div>
+          <h3>Quality Promise</h3>
+          <p class="contact-value">100% Fresh Daily</p>
+          <p class="contact-value">Best Prices in LKR</p>
+        </div>
+      </div>
+
+      <!-- Full Price Boards -->
+      <div class="price-boards-section" data-animate="fade-up">
+        <h3 class="price-boards-title">📋 Our Official Price Lists</h3>
+        <div class="price-boards-grid">
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.10.jpeg" alt="Sweets Price List" loading="lazy" />
+            <span>Sweets & Cakes</span>
+          </div>
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (1).jpeg" alt="Short Eats Price List" loading="lazy" />
+            <span>Short Eats</span>
+          </div>
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11 (2).jpeg" alt="Milkshakes Price List" loading="lazy" />
+            <span>Milkshakes</span>
+          </div>
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.11.jpeg" alt="Sandwich Price List" loading="lazy" />
+            <span>Sandwiches</span>
+          </div>
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12 (1).jpeg" alt="Indian Food Price List" loading="lazy" />
+            <span>Indian Foods</span>
+          </div>
+          <div class="price-board-card">
+            <img src="assets/price/WhatsApp Image 2026-04-10 at 13.22.12.jpeg" alt="Fruit Juice Price List" loading="lazy" />
+            <span>Fruit Juices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-icon">🍛</span>
+            <div>
+              <span class="footer-brand-name">Yankee</span>
+              <span class="footer-brand-sub">Food Hut & Juice Bar</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Authentic Sri Lankan flavors, crafted with love and served fresh every day.</p>
+          <div class="footer-phones">
+            <a href="tel:0761063483">📞 076 106 3483</a>
+            <a href="tel:0710323388">📞 071 032 3388</a>
+          </div>
+        </div>
+        <div class="footer-menu">
+          <h4>Menu Categories</h4>
+          <ul>
+            <li><a href="rice-meals.html">🍛 Rice & Meals</a></li>
+            <li><a href="short-eats.html">🍱 Short Eats</a></li>
+            <li><a href="sandwiches.html">🥪 Sandwiches</a></li>
+            <li><a href="sweets.html">🧁 Sweets & Cakes</a></li>
+            <li><a href="indian-foods.html">🫓 Indian Foods</a></li>
+            <li><a href="juices.html">🥤 Fruit Juices</a></li>
+            <li><a href="milkshakes.html">🥛 Milkshakes</a></li>
+          </ul>
+        </div>
+        <div class="footer-info">
+          <h4>Quick Info</h4>
+          <ul>
+            <li>⏰ Mon–Sun: 7AM – 10PM</li>
+            <li>🚀 Dine In & Takeaway</li>
+            <li>🎪 Catering Available</li>
+            <li>💰 Prices in LKR</li>
+            <li>🌿 Fresh Daily</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Yankee Food Hut & Juice Bar. All rights reserved.</p>
+        <p style="display:flex;align-items:center;gap:6px;font-size:0.78rem;color:#555;">💻 Developed by <a href="tel:0766675954" style="color:#FFA935;font-weight:600;">Sathsara Sandeep</a> &nbsp;|&nbsp; <a href="tel:0766675954" style="color:#FFA935;font-weight:600;">076 667 5954</a></p>
+        <p>All prices in LKR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Order Button -->
+  <button class="float-call" id="float-wa" onclick="toggleCart()" aria-label="View Order">
+    <span class="float-call-icon">🛒</span>
+    <span class="float-call-text">My Order</span>
+    <span class="float-cart-badge" id="floatCartBadge" style="display:none">0</span>
+  </button>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- ========== CART DRAWER ========== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div class="cart-header-left">
+        <span class="cart-title-icon">🛒</span>
+        <h3>Your Order</h3>
+      </div>
+      <button class="cart-close" onclick="toggleCart()" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty-icon">🍽️</div>
+        <p>Your order is empty</p>
+        <span>Add items from the menu to get started!</span>
+      </div>
+      <ul class="cart-items" id="cartItems"></ul>
+    </div>
+
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-note-wrap">
+        <label for="cartNote">📝 Special Instructions (optional)</label>
+        <textarea id="cartNote" placeholder="e.g. No onions, extra spicy, delivery address..." rows="3"></textarea>
+      </div>
+      <div class="cart-total-row">
+        <span>Total Estimate</span>
+        <span class="cart-total-amount" id="cartTotal">LKR 0</span>
+      </div>
+      <button class="cart-whatsapp-btn" id="cartWABtn" onclick="sendWhatsAppOrder()">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Send Order via WhatsApp
+      </button>
+      <button class="cart-clear-btn" onclick="clearCart()">🗑 Clear Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
